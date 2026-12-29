@@ -1,6 +1,6 @@
 # Crypto withdrawal fees by network and exchange
 
-As of December 29, 2026, 02:47 UTC: a USDT withdrawal costs least over BEP20 (BNB Chain) on Bitget (0.01 USDT); over TRC20 (TRON) the lowest fee is 1 USDT on WhiteBIT. Closed for withdrawal right now: USDT over TON on Gate; USDT over Avalanche on Bitget; USDT over Bitcoin on Gate; USDC over TRC20 (TRON) on Gate; BTC over Lightning on Bitget; BTC over XRP Ledger on Bitstamp; BTC over Arbitrum on KuCoin; ETH over XRP Ledger on Bitstamp and 1 more.
+As of December 29, 2026, 07:50 UTC: a USDT withdrawal costs least over BEP20 (BNB Chain) on Bitget (0.01 USDT); over TRC20 (TRON) the lowest fee is 1 USDT on WhiteBIT. Closed for withdrawal right now: USDT over TON on Gate; USDT over Bitcoin on Gate; USDC over TRC20 (TRON) on Gate; BTC over Lightning on Bitget; BTC over XRP Ledger on Bitstamp; BTC over Arbitrum on KuCoin; ETH over XRP Ledger on Bitstamp; DOGE over Dogecoin on Bitfinex.
 
 What it costs to withdraw USDT, USDC, BTC, ETH, SOL, XRP, TRX, TON, BNB, DOGE over each network on KuCoin, Bitget, WhiteBIT, XT.COM and Bitvavo, and where that network is open or closed on these and on Gate, Bithumb, Bitstamp and Bitfinex, which publish the state but not the fee by network. From the exchanges' own public data, read every 15 minutes on the live pages, here four times a day.
 
@@ -13,13 +13,13 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 | TRC20 (TRON) | 1.99 | open | 1.5 | **1** | open | open | open | **1** |
 | ERC20 (Ethereum) | from 5.5 | open | 1 | **0.65** | open | open | open | 1 |
 | Solana | 1.5 | open | **0.5** | **0.5** |  | open | open | 1 |
+| Avalanche | 1 | open | **0.04** | **0.04** |  |  | open | 1 |
 | Aptos | 0.5 | open | **0.03** |  | open |  | open | 0.1 |
 | BEP20 (BNB Chain) | 1 | open | **0.01** | 1 |  |  |  | 0.5 |
 | TON | 0.5 | closed | **0.15** | **0.15** |  |  | open | 1 |
 | Arbitrum | 1 | open | **0.1** | **0.1** |  |  |  | 2 |
 | Optimism | 1 | open | **0.014** | 0.027 |  |  |  | 1 |
 | Polygon | 0.8 | open | 0.07 | 0.05 |  |  |  | **0.02** |
-| Avalanche | 1 | open | closed | **0.04** |  |  | open | 1 |
 | NEAR | 0.5 | open |  | **0.2** |  |  | open |  |
 | Bitcoin |  | closed |  |  |  |  |  |  |
 
@@ -27,14 +27,14 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| ERC20 (Ethereum) | from 5.5 | open | 0.999231 | **0.79** | open | 1.3 | open | open | 4 |
+| ERC20 (Ethereum) | from 5.5 | open | 0.999181 | **0.79** | open | 1.3 | open | open | 4 |
 | Solana | 1 | open | 0.5 | **0.3** |  |  | open |  | 1 |
-| Arbitrum | 1 | open | **0.149885** | 0.175 |  |  | open |  | 1 |
+| Arbitrum | 1 | open | **0.149861** | 0.175 |  |  | open |  | 1 |
 | Optimism | 1 | open | **0.05** | **0.05** |  |  | open |  | 1 |
 | Polygon | 0.7 | open | 0.12 | 0.12 |  |  | open |  | **0.02** |
 | Avalanche | 1 | open | **0.056** | 0.15 |  |  | open |  | 1 |
-| Base | 0.5 | open | **0.099924** | 0.1 |  |  |  |  | 1 |
-| BEP20 (BNB Chain) |  | open | 0.14988459 | 0.125 |  |  |  |  | **0.001** |
+| Base | 0.5 | open | **0.099919** | 0.1 |  |  |  |  | 1 |
+| BEP20 (BNB Chain) |  | open | 0.14986063 | 0.125 |  |  |  |  | **0.001** |
 | Aptos |  | open | **0** |  |  |  |  |  | 1 |
 | NEAR | 0.5 | open |  | **0.2** |  |  |  |  |  |
 | Sui | 0.5 | open |  |  |  |  |  |  |  |
@@ -56,11 +56,11 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| Ethereum | 0.001 | open | **0.00012842** | 0.000318 | open | 0.00048 | open | open | 0.0044 |
-| Arbitrum | 0.0002 | open | **0.000002** | 0.00005 | open |  |  |  | 0.00127 |
-| Optimism | 0.0002 | open | 0.00012842 | **0.000118** | open |  | open |  |  |
-| BEP20 (BNB Chain) | 0.00024 | open | **0.000005** | 0.0000381 |  |  |  |  | 0.0003 |
-| Base | 0.0003 | open | 0.000065 | **0.0000525** |  |  |  |  | 0.00127 |
+| Ethereum | 0.001 | open | **0.00012634** | 0.000318 | open | 0.00048 | open | open | 0.0045 |
+| Arbitrum | 0.0002 | open | **0.000002** | 0.00005 | open |  |  |  | 0.00128 |
+| Optimism | 0.0002 | open | 0.00012634 | **0.000118** | open |  | open |  |  |
+| BEP20 (BNB Chain) | 0.00024 | open | **0.000005** | 0.0000383 |  |  |  |  | 0.0003 |
+| Base | 0.0003 | open | 0.000064 | **0.0000525** |  |  |  |  | 0.00128 |
 | Polygon |  |  |  |  |  |  | open |  |  |
 | XRP Ledger |  |  |  |  |  |  | closed |  |  |
 
@@ -68,21 +68,21 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| Solana | 0.008 | open | **0.001** | **0.001** | open | 0.0098 | open | open | 0.017 |
+| Solana | 0.008 | open | **0.001** | **0.001** | open | 0.0099 | open | open | 0.017 |
 | BEP20 (BNB Chain) |  |  |  |  |  |  |  |  | 0.008 |
 
 ## XRP withdrawal fee, in XRP
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| XRP Ledger | 0.3 | open | **0.2** | **0.2** | open | 0.56 | open | open |  |
+| XRP Ledger | 0.3 | open | **0.2** | **0.2** | open | 0.57 | open | open |  |
 | BEP20 (BNB Chain) |  |  |  |  |  |  |  |  | 1 |
 
 ## TRX withdrawal fee, in TRX
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| TRON | **from 1.5** | open | **1.5** | **1.5** | open | 1.6 | open | open | 3 |
+| TRON | **from 1.5** | open | **1.5** | **1.5** | open | **1.5** | open | open | 3 |
 
 ## TON withdrawal fee, in TON
 
