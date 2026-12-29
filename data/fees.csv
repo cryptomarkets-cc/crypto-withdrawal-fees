@@ -1,225 +1,225 @@
 coin,network,exchange,withdrawals,deposits,fee_in_coin,fee_kind,read_at
-USDT,TRC20 (TRON),whitebit,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),bitget,open,open,1.5,fixed,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),kucoin,open,open,1.99,fixed,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),bithumb,open,open,,,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDT,TRC20 (TRON),bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),whitebit,open,open,0.65,fixed,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),bitget,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),kucoin,open,open,5.5,grows with the amount,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),bithumb,open,open,,,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDT,ERC20 (Ethereum),bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Solana,bitget,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDT,Solana,whitebit,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDT,Solana,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,Solana,kucoin,open,open,1.5,fixed,2026-12-29T07:50:00.000Z
-USDT,Solana,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Solana,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Solana,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Avalanche,bitget,open,open,0.04,fixed,2026-12-29T07:50:00.000Z
-USDT,Avalanche,whitebit,open,open,0.04,fixed,2026-12-29T07:50:00.000Z
-USDT,Avalanche,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,Avalanche,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,Avalanche,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Avalanche,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Aptos,bitget,open,open,0.03,fixed,2026-12-29T07:50:00.000Z
-USDT,Aptos,xt,open,open,0.1,fixed,2026-12-29T07:50:00.000Z
-USDT,Aptos,kucoin,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDT,Aptos,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Aptos,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Aptos,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,BEP20 (BNB Chain),bitget,open,open,0.01,fixed,2026-12-29T07:50:00.000Z
-USDT,BEP20 (BNB Chain),xt,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDT,BEP20 (BNB Chain),kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,BEP20 (BNB Chain),whitebit,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,TON,bitget,open,open,0.15,fixed,2026-12-29T07:50:00.000Z
-USDT,TON,whitebit,open,open,0.15,fixed,2026-12-29T07:50:00.000Z
-USDT,TON,kucoin,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDT,TON,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,TON,gate,closed,open,,,2026-12-29T07:50:00.000Z
-USDT,TON,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Arbitrum,bitget,open,open,0.1,fixed,2026-12-29T07:50:00.000Z
-USDT,Arbitrum,whitebit,open,open,0.1,fixed,2026-12-29T07:50:00.000Z
-USDT,Arbitrum,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,Arbitrum,xt,open,open,2,fixed,2026-12-29T07:50:00.000Z
-USDT,Arbitrum,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Optimism,bitget,open,open,0.014,fixed,2026-12-29T07:50:00.000Z
-USDT,Optimism,whitebit,open,open,0.027,fixed,2026-12-29T07:50:00.000Z
-USDT,Optimism,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,Optimism,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDT,Optimism,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Polygon,xt,open,open,0.02,fixed,2026-12-29T07:50:00.000Z
-USDT,Polygon,whitebit,open,open,0.05,fixed,2026-12-29T07:50:00.000Z
-USDT,Polygon,bitget,open,open,0.07,fixed,2026-12-29T07:50:00.000Z
-USDT,Polygon,kucoin,open,open,0.8,fixed,2026-12-29T07:50:00.000Z
-USDT,Polygon,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,NEAR,whitebit,open,open,0.2,fixed,2026-12-29T07:50:00.000Z
-USDT,NEAR,kucoin,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDT,NEAR,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDT,NEAR,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDT,Bitcoin,gate,closed,closed,,,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),whitebit,open,open,0.79,fixed,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),bitget,open,open,0.999181,fixed,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),bitvavo,open,open,1.3,fixed,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),xt,open,open,4,fixed,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),kucoin,open,open,5.5,grows with the amount,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),bithumb,open,open,,,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,ERC20 (Ethereum),bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Solana,whitebit,open,open,0.3,fixed,2026-12-29T07:50:00.000Z
-USDC,Solana,bitget,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDC,Solana,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Solana,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Solana,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Solana,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Arbitrum,bitget,open,open,0.149861,fixed,2026-12-29T07:50:00.000Z
-USDC,Arbitrum,whitebit,open,open,0.175,fixed,2026-12-29T07:50:00.000Z
-USDC,Arbitrum,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Arbitrum,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Arbitrum,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Arbitrum,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Optimism,bitget,open,open,0.05,fixed,2026-12-29T07:50:00.000Z
-USDC,Optimism,whitebit,open,open,0.05,fixed,2026-12-29T07:50:00.000Z
-USDC,Optimism,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Optimism,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Optimism,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Optimism,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Polygon,xt,open,open,0.02,fixed,2026-12-29T07:50:00.000Z
-USDC,Polygon,bitget,open,open,0.12,fixed,2026-12-29T07:50:00.000Z
-USDC,Polygon,whitebit,open,open,0.12,fixed,2026-12-29T07:50:00.000Z
-USDC,Polygon,kucoin,open,open,0.7,fixed,2026-12-29T07:50:00.000Z
-USDC,Polygon,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Polygon,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Avalanche,bitget,open,open,0.056,fixed,2026-12-29T07:50:00.000Z
-USDC,Avalanche,whitebit,open,open,0.15,fixed,2026-12-29T07:50:00.000Z
-USDC,Avalanche,kucoin,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Avalanche,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Avalanche,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Avalanche,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Base,bitget,open,open,0.099919,fixed,2026-12-29T07:50:00.000Z
-USDC,Base,whitebit,open,open,0.1,fixed,2026-12-29T07:50:00.000Z
-USDC,Base,kucoin,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDC,Base,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Base,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,BEP20 (BNB Chain),xt,open,open,0.001,fixed,2026-12-29T07:50:00.000Z
-USDC,BEP20 (BNB Chain),whitebit,open,open,0.125,fixed,2026-12-29T07:50:00.000Z
-USDC,BEP20 (BNB Chain),bitget,open,open,0.14986063,fixed,2026-12-29T07:50:00.000Z
-USDC,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Aptos,bitget,open,open,0,fixed,2026-12-29T07:50:00.000Z
-USDC,Aptos,xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Aptos,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,NEAR,whitebit,open,open,0.2,fixed,2026-12-29T07:50:00.000Z
-USDC,NEAR,kucoin,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDC,NEAR,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Sui,kucoin,open,open,0.5,fixed,2026-12-29T07:50:00.000Z
-USDC,Sui,gate,open,open,,,2026-12-29T07:50:00.000Z
-USDC,Stellar,whitebit,open,open,1,fixed,2026-12-29T07:50:00.000Z
-USDC,Stellar,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-USDC,TRC20 (TRON),gate,closed,closed,,,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,bitget,open,open,0.00002,fixed,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,bitvavo,open,open,0.000028,fixed,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,kucoin,open,open,0.00008,fixed,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,whitebit,open,open,0.00009,fixed,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,xt,open,open,0.0002,fixed,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,gate,open,open,,,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-BTC,Bitcoin,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-BTC,BEP20 (BNB Chain),bitget,open,open,0.00000029,fixed,2026-12-29T07:50:00.000Z
-BTC,BEP20 (BNB Chain),kucoin,open,open,0.000004,fixed,2026-12-29T07:50:00.000Z
-BTC,BEP20 (BNB Chain),xt,open,open,0.00001,fixed,2026-12-29T07:50:00.000Z
-BTC,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T07:50:00.000Z
-BTC,Lightning,bitget,closed,closed,0.00001,fixed,2026-12-29T07:50:00.000Z
-BTC,Lightning,kucoin,open,closed,0.00002,fixed,2026-12-29T07:50:00.000Z
-BTC,Lightning,whitebit,open,open,,,2026-12-29T07:50:00.000Z
-BTC,Lightning,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-BTC,ERC20 (Ethereum),xt,open,open,0.00014,fixed,2026-12-29T07:50:00.000Z
-BTC,XRP Ledger,bitstamp,closed,closed,,,2026-12-29T07:50:00.000Z
-BTC,Arbitrum,kucoin,closed,closed,0.0001,fixed,2026-12-29T07:50:00.000Z
-ETH,Ethereum,bitget,open,open,0.00012634,fixed,2026-12-29T07:50:00.000Z
-ETH,Ethereum,whitebit,open,open,0.000318,fixed,2026-12-29T07:50:00.000Z
-ETH,Ethereum,bitvavo,open,open,0.00048,fixed,2026-12-29T07:50:00.000Z
-ETH,Ethereum,kucoin,open,open,0.001,fixed,2026-12-29T07:50:00.000Z
-ETH,Ethereum,xt,open,open,0.0045,fixed,2026-12-29T07:50:00.000Z
-ETH,Ethereum,gate,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Ethereum,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Ethereum,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Ethereum,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Arbitrum,bitget,open,open,0.000002,fixed,2026-12-29T07:50:00.000Z
-ETH,Arbitrum,whitebit,open,open,0.00005,fixed,2026-12-29T07:50:00.000Z
-ETH,Arbitrum,kucoin,open,open,0.0002,fixed,2026-12-29T07:50:00.000Z
-ETH,Arbitrum,xt,open,open,0.00128,fixed,2026-12-29T07:50:00.000Z
-ETH,Arbitrum,gate,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Arbitrum,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Optimism,whitebit,open,open,0.000118,fixed,2026-12-29T07:50:00.000Z
-ETH,Optimism,bitget,open,open,0.00012634,fixed,2026-12-29T07:50:00.000Z
-ETH,Optimism,kucoin,open,open,0.0002,fixed,2026-12-29T07:50:00.000Z
-ETH,Optimism,gate,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Optimism,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Optimism,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-ETH,BEP20 (BNB Chain),bitget,open,open,0.000005,fixed,2026-12-29T07:50:00.000Z
-ETH,BEP20 (BNB Chain),whitebit,open,open,0.0000383,fixed,2026-12-29T07:50:00.000Z
-ETH,BEP20 (BNB Chain),kucoin,open,open,0.00024,fixed,2026-12-29T07:50:00.000Z
-ETH,BEP20 (BNB Chain),xt,open,open,0.0003,fixed,2026-12-29T07:50:00.000Z
-ETH,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Base,whitebit,open,open,0.0000525,fixed,2026-12-29T07:50:00.000Z
-ETH,Base,bitget,open,open,0.000064,fixed,2026-12-29T07:50:00.000Z
-ETH,Base,kucoin,open,open,0.0003,fixed,2026-12-29T07:50:00.000Z
-ETH,Base,xt,open,open,0.00128,fixed,2026-12-29T07:50:00.000Z
-ETH,Base,gate,open,open,,,2026-12-29T07:50:00.000Z
-ETH,Polygon,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-ETH,XRP Ledger,bitstamp,closed,closed,,,2026-12-29T07:50:00.000Z
-SOL,Solana,bitget,open,open,0.001,fixed,2026-12-29T07:50:00.000Z
-SOL,Solana,whitebit,open,open,0.001,fixed,2026-12-29T07:50:00.000Z
-SOL,Solana,kucoin,open,open,0.008,fixed,2026-12-29T07:50:00.000Z
-SOL,Solana,bitvavo,open,open,0.0099,fixed,2026-12-29T07:50:00.000Z
-SOL,Solana,xt,open,open,0.017,fixed,2026-12-29T07:50:00.000Z
-SOL,Solana,gate,open,open,,,2026-12-29T07:50:00.000Z
-SOL,Solana,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-SOL,Solana,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-SOL,Solana,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-SOL,BEP20 (BNB Chain),xt,open,open,0.008,fixed,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,bitget,open,open,0.2,fixed,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,whitebit,open,open,0.2,fixed,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,kucoin,open,open,0.3,fixed,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,bitvavo,open,open,0.57,fixed,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,gate,open,open,,,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-XRP,XRP Ledger,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-XRP,BEP20 (BNB Chain),xt,open,open,1,fixed,2026-12-29T07:50:00.000Z
-TRX,TRON,kucoin,open,open,1.5,grows with the amount,2026-12-29T07:50:00.000Z
-TRX,TRON,bitget,open,open,1.5,fixed,2026-12-29T07:50:00.000Z
-TRX,TRON,whitebit,open,open,1.5,fixed,2026-12-29T07:50:00.000Z
-TRX,TRON,bitvavo,open,open,1.5,fixed,2026-12-29T07:50:00.000Z
-TRX,TRON,xt,open,open,3,fixed,2026-12-29T07:50:00.000Z
-TRX,TRON,gate,open,open,,,2026-12-29T07:50:00.000Z
-TRX,TRON,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-TRX,TRON,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-TRX,TRON,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-TON,TON,bitfinex,open,open,,,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,bitget,open,open,0.00005,fixed,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,whitebit,open,open,0.000125,fixed,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,bitvavo,open,open,0.00093,fixed,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,xt,open,open,0.0011,fixed,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,kucoin,open,open,0.0012,fixed,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,gate,open,open,,,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-BNB,BNB Chain,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,bitget,open,open,4,fixed,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,whitebit,open,open,4,fixed,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,kucoin,open,open,6.5717,fixed,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,bitvavo,open,open,7.3,fixed,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,xt,open,open,21,fixed,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,gate,open,open,,,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,bithumb,open,open,,,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,bitstamp,open,open,,,2026-12-29T07:50:00.000Z
-DOGE,Dogecoin,bitfinex,closed,closed,,,2026-12-29T07:50:00.000Z
+USDT,TRC20 (TRON),whitebit,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),bitget,open,open,1.5,fixed,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),kucoin,open,open,1.99,fixed,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),bithumb,open,open,,,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDT,TRC20 (TRON),bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),whitebit,open,open,0.65,fixed,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),bitget,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),kucoin,open,open,5.5,grows with the amount,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),bithumb,open,open,,,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDT,ERC20 (Ethereum),bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Solana,bitget,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDT,Solana,whitebit,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDT,Solana,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,Solana,kucoin,open,open,1.5,fixed,2026-12-29T13:38:00.000Z
+USDT,Solana,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Solana,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Solana,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Avalanche,bitget,open,open,0.04,fixed,2026-12-29T13:38:00.000Z
+USDT,Avalanche,whitebit,open,open,0.04,fixed,2026-12-29T13:38:00.000Z
+USDT,Avalanche,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,Avalanche,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,Avalanche,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Avalanche,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Aptos,bitget,open,open,0.03,fixed,2026-12-29T13:38:00.000Z
+USDT,Aptos,xt,open,open,0.1,fixed,2026-12-29T13:38:00.000Z
+USDT,Aptos,kucoin,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDT,Aptos,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Aptos,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Aptos,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,BEP20 (BNB Chain),bitget,open,open,0.01,fixed,2026-12-29T13:38:00.000Z
+USDT,BEP20 (BNB Chain),xt,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDT,BEP20 (BNB Chain),kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,BEP20 (BNB Chain),whitebit,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,TON,bitget,open,open,0.15,fixed,2026-12-29T13:38:00.000Z
+USDT,TON,whitebit,open,open,0.15,fixed,2026-12-29T13:38:00.000Z
+USDT,TON,kucoin,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDT,TON,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,TON,gate,closed,open,,,2026-12-29T13:38:00.000Z
+USDT,TON,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Arbitrum,bitget,open,open,0.1,fixed,2026-12-29T13:38:00.000Z
+USDT,Arbitrum,whitebit,open,open,0.1,fixed,2026-12-29T13:38:00.000Z
+USDT,Arbitrum,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,Arbitrum,xt,open,open,2,fixed,2026-12-29T13:38:00.000Z
+USDT,Arbitrum,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Optimism,bitget,open,open,0.014,fixed,2026-12-29T13:38:00.000Z
+USDT,Optimism,whitebit,open,open,0.027,fixed,2026-12-29T13:38:00.000Z
+USDT,Optimism,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,Optimism,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDT,Optimism,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Polygon,xt,open,open,0.02,fixed,2026-12-29T13:38:00.000Z
+USDT,Polygon,whitebit,open,open,0.05,fixed,2026-12-29T13:38:00.000Z
+USDT,Polygon,bitget,open,open,0.07,fixed,2026-12-29T13:38:00.000Z
+USDT,Polygon,kucoin,open,open,0.8,fixed,2026-12-29T13:38:00.000Z
+USDT,Polygon,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,NEAR,whitebit,open,open,0.2,fixed,2026-12-29T13:38:00.000Z
+USDT,NEAR,kucoin,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDT,NEAR,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDT,NEAR,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDT,Bitcoin,gate,closed,closed,,,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),whitebit,open,open,0.79,fixed,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),bitget,open,open,0.999101,fixed,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),bitvavo,open,open,1.3,fixed,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),xt,open,open,4,fixed,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),kucoin,open,open,5.5,grows with the amount,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),bithumb,open,open,,,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,ERC20 (Ethereum),bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Solana,whitebit,open,open,0.3,fixed,2026-12-29T13:38:00.000Z
+USDC,Solana,bitget,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDC,Solana,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Solana,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Solana,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Solana,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Arbitrum,bitget,open,open,0.149866,fixed,2026-12-29T13:38:00.000Z
+USDC,Arbitrum,whitebit,open,open,0.175,fixed,2026-12-29T13:38:00.000Z
+USDC,Arbitrum,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Arbitrum,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Arbitrum,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Arbitrum,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Optimism,bitget,open,open,0.05,fixed,2026-12-29T13:38:00.000Z
+USDC,Optimism,whitebit,open,open,0.05,fixed,2026-12-29T13:38:00.000Z
+USDC,Optimism,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Optimism,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Optimism,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Optimism,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Polygon,xt,open,open,0.02,fixed,2026-12-29T13:38:00.000Z
+USDC,Polygon,bitget,open,open,0.12,fixed,2026-12-29T13:38:00.000Z
+USDC,Polygon,whitebit,open,open,0.12,fixed,2026-12-29T13:38:00.000Z
+USDC,Polygon,kucoin,open,open,0.7,fixed,2026-12-29T13:38:00.000Z
+USDC,Polygon,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Polygon,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Avalanche,bitget,open,open,0.056,fixed,2026-12-29T13:38:00.000Z
+USDC,Avalanche,whitebit,open,open,0.15,fixed,2026-12-29T13:38:00.000Z
+USDC,Avalanche,kucoin,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Avalanche,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Avalanche,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Avalanche,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Base,bitget,open,open,0.099911,fixed,2026-12-29T13:38:00.000Z
+USDC,Base,whitebit,open,open,0.1,fixed,2026-12-29T13:38:00.000Z
+USDC,Base,kucoin,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDC,Base,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Base,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,BEP20 (BNB Chain),xt,open,open,0.001,fixed,2026-12-29T13:38:00.000Z
+USDC,BEP20 (BNB Chain),whitebit,open,open,0.125,fixed,2026-12-29T13:38:00.000Z
+USDC,BEP20 (BNB Chain),bitget,open,open,0.14986513,fixed,2026-12-29T13:38:00.000Z
+USDC,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Aptos,bitget,open,open,0,fixed,2026-12-29T13:38:00.000Z
+USDC,Aptos,xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Aptos,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,NEAR,whitebit,open,open,0.2,fixed,2026-12-29T13:38:00.000Z
+USDC,NEAR,kucoin,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDC,NEAR,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Sui,kucoin,open,open,0.5,fixed,2026-12-29T13:38:00.000Z
+USDC,Sui,gate,open,open,,,2026-12-29T13:38:00.000Z
+USDC,Stellar,whitebit,open,open,1,fixed,2026-12-29T13:38:00.000Z
+USDC,Stellar,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+USDC,TRC20 (TRON),gate,closed,closed,,,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,bitget,open,open,0.00002,fixed,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,bitvavo,open,open,0.000028,fixed,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,kucoin,open,open,0.00008,fixed,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,whitebit,open,open,0.00009,fixed,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,xt,open,open,0.0002,fixed,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,gate,open,open,,,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+BTC,Bitcoin,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+BTC,BEP20 (BNB Chain),bitget,open,open,0.00000029,fixed,2026-12-29T13:38:00.000Z
+BTC,BEP20 (BNB Chain),kucoin,open,open,0.000004,fixed,2026-12-29T13:38:00.000Z
+BTC,BEP20 (BNB Chain),xt,open,open,0.00001,fixed,2026-12-29T13:38:00.000Z
+BTC,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T13:38:00.000Z
+BTC,Lightning,bitget,closed,closed,0.00001,fixed,2026-12-29T13:38:00.000Z
+BTC,Lightning,kucoin,open,closed,0.00002,fixed,2026-12-29T13:38:00.000Z
+BTC,Lightning,whitebit,open,open,,,2026-12-29T13:38:00.000Z
+BTC,Lightning,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+BTC,ERC20 (Ethereum),xt,open,open,0.00014,fixed,2026-12-29T13:38:00.000Z
+BTC,XRP Ledger,bitstamp,closed,closed,,,2026-12-29T13:38:00.000Z
+BTC,Arbitrum,kucoin,closed,closed,0.0001,fixed,2026-12-29T13:38:00.000Z
+ETH,Ethereum,bitget,open,open,0.00012837,fixed,2026-12-29T13:38:00.000Z
+ETH,Ethereum,whitebit,open,open,0.000318,fixed,2026-12-29T13:38:00.000Z
+ETH,Ethereum,bitvavo,open,open,0.00049,fixed,2026-12-29T13:38:00.000Z
+ETH,Ethereum,kucoin,open,open,0.001,fixed,2026-12-29T13:38:00.000Z
+ETH,Ethereum,xt,open,open,0.0045,fixed,2026-12-29T13:38:00.000Z
+ETH,Ethereum,gate,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Ethereum,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Ethereum,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Ethereum,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Arbitrum,bitget,open,open,0.000002,fixed,2026-12-29T13:38:00.000Z
+ETH,Arbitrum,whitebit,open,open,0.00005,fixed,2026-12-29T13:38:00.000Z
+ETH,Arbitrum,kucoin,open,open,0.0002,fixed,2026-12-29T13:38:00.000Z
+ETH,Arbitrum,xt,open,open,0.00129,fixed,2026-12-29T13:38:00.000Z
+ETH,Arbitrum,gate,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Arbitrum,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Optimism,whitebit,open,open,0.000119,fixed,2026-12-29T13:38:00.000Z
+ETH,Optimism,bitget,open,open,0.00012837,fixed,2026-12-29T13:38:00.000Z
+ETH,Optimism,kucoin,open,open,0.0002,fixed,2026-12-29T13:38:00.000Z
+ETH,Optimism,gate,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Optimism,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Optimism,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+ETH,BEP20 (BNB Chain),bitget,open,open,0.000005,fixed,2026-12-29T13:38:00.000Z
+ETH,BEP20 (BNB Chain),whitebit,open,open,0.0000385,fixed,2026-12-29T13:38:00.000Z
+ETH,BEP20 (BNB Chain),kucoin,open,open,0.00024,fixed,2026-12-29T13:38:00.000Z
+ETH,BEP20 (BNB Chain),xt,open,open,0.0003,fixed,2026-12-29T13:38:00.000Z
+ETH,BEP20 (BNB Chain),gate,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Base,whitebit,open,open,0.0000525,fixed,2026-12-29T13:38:00.000Z
+ETH,Base,bitget,open,open,0.000065,fixed,2026-12-29T13:38:00.000Z
+ETH,Base,kucoin,open,open,0.0003,fixed,2026-12-29T13:38:00.000Z
+ETH,Base,xt,open,open,0.00129,fixed,2026-12-29T13:38:00.000Z
+ETH,Base,gate,open,open,,,2026-12-29T13:38:00.000Z
+ETH,Polygon,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+ETH,XRP Ledger,bitstamp,closed,closed,,,2026-12-29T13:38:00.000Z
+SOL,Solana,bitget,open,open,0.001,fixed,2026-12-29T13:38:00.000Z
+SOL,Solana,whitebit,open,open,0.001,fixed,2026-12-29T13:38:00.000Z
+SOL,Solana,kucoin,open,open,0.008,fixed,2026-12-29T13:38:00.000Z
+SOL,Solana,bitvavo,open,open,0.0099,fixed,2026-12-29T13:38:00.000Z
+SOL,Solana,xt,open,open,0.017,fixed,2026-12-29T13:38:00.000Z
+SOL,Solana,gate,open,open,,,2026-12-29T13:38:00.000Z
+SOL,Solana,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+SOL,Solana,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+SOL,Solana,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+SOL,BEP20 (BNB Chain),xt,open,open,0.008,fixed,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,bitget,open,open,0.2,fixed,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,whitebit,open,open,0.2,fixed,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,kucoin,open,open,0.3,fixed,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,bitvavo,open,open,0.57,fixed,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,gate,open,open,,,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+XRP,XRP Ledger,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+XRP,BEP20 (BNB Chain),xt,open,open,1,fixed,2026-12-29T13:38:00.000Z
+TRX,TRON,kucoin,open,open,1.5,grows with the amount,2026-12-29T13:38:00.000Z
+TRX,TRON,bitget,open,open,1.5,fixed,2026-12-29T13:38:00.000Z
+TRX,TRON,whitebit,open,open,1.5,fixed,2026-12-29T13:38:00.000Z
+TRX,TRON,bitvavo,open,open,1.5,fixed,2026-12-29T13:38:00.000Z
+TRX,TRON,xt,open,open,3,fixed,2026-12-29T13:38:00.000Z
+TRX,TRON,gate,open,open,,,2026-12-29T13:38:00.000Z
+TRX,TRON,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+TRX,TRON,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+TRX,TRON,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+TON,TON,bitfinex,open,open,,,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,bitget,open,open,0.00005,fixed,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,whitebit,open,open,0.000125,fixed,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,bitvavo,open,open,0.00093,fixed,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,xt,open,open,0.0011,fixed,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,kucoin,open,open,0.0012,fixed,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,gate,open,open,,,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+BNB,BNB Chain,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,bitget,open,open,4,fixed,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,whitebit,open,open,4,fixed,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,kucoin,open,open,6.5717,fixed,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,bitvavo,open,open,7.3,fixed,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,xt,open,open,22,fixed,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,gate,open,open,,,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,bithumb,open,open,,,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,bitstamp,open,open,,,2026-12-29T13:38:00.000Z
+DOGE,Dogecoin,bitfinex,closed,closed,,,2026-12-29T13:38:00.000Z
