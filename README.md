@@ -1,6 +1,6 @@
 # Crypto withdrawal fees by network and exchange
 
-As of December 30, 2026, 19:24 UTC: a USDT withdrawal costs least over BEP20 (BNB Chain) on Bitget (0.01 USDT); over TRC20 (TRON) the lowest fee is 1 USDT on WhiteBIT. Closed for withdrawal right now: USDT over TON on Gate; USDT over Bitcoin on Gate; USDC over Base on Bitget; USDC over TRC20 (TRON) on Gate; BTC over Lightning on Bitget; BTC over XRP Ledger on Bitstamp; BTC over Arbitrum on KuCoin; ETH over Arbitrum on KuCoin and 2 more.
+As of December 31, 2026, 07:01 UTC: a USDT withdrawal costs least over BEP20 (BNB Chain) on Bitget (0.01 USDT); over TRC20 (TRON) the lowest fee is 1 USDT on WhiteBIT. Closed for withdrawal right now: USDT over TON on Gate; USDT over Bitcoin on Gate; USDC over TRC20 (TRON) on Gate; BTC over Lightning on Bitget; BTC over XRP Ledger on Bitstamp; BTC over Arbitrum on KuCoin; ETH over Arbitrum on KuCoin; ETH over XRP Ledger on Bitstamp and 1 more.
 
 What it costs to withdraw USDT, USDC, BTC, ETH, SOL, XRP, TRX, TON, BNB, DOGE over each network on KuCoin, Bitget, WhiteBIT, XT.COM and Bitvavo, and where that network is open or closed on these and on Gate, Bithumb, Bitstamp and Bitfinex, which publish the state but not the fee by network. From the exchanges' own public data, read every 15 minutes on the live pages, here four times a day.
 
@@ -27,14 +27,14 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| ERC20 (Ethereum) | from 5.5 | open | 0.999141 | **0.79** | open | 1.4 | open | open | 4 |
+| ERC20 (Ethereum) | from 5.5 | open | 0.998992 | **0.79** | open | 1.4 | open | open | 4 |
 | Solana | 1 | open | 0.5 | **0.3** |  |  | open |  | 1 |
-| Arbitrum | 1 | open | **0.149872** | 0.175 |  |  | open |  | 1 |
+| Arbitrum | 1 | open | **0.149849** | 0.175 |  |  | open |  | 1 |
 | Optimism | 1 | open | **0.05** | **0.05** |  |  | open |  | 1 |
 | Polygon | 0.7 | open | 0.12 | 0.12 |  |  | open |  | **0.02** |
 | Avalanche | 1 | open | **0.056** | 0.15 |  |  | open |  | 1 |
-| BEP20 (BNB Chain) |  | open | 0.14987112 | 0.125 |  |  |  |  | **0.001** |
-| Base | 0.5 | open | closed | **0.1** |  |  |  |  | 1 |
+| Base | 0.5 | open | **0.0999** | 0.1 |  |  |  |  | 1 |
+| BEP20 (BNB Chain) |  | open | 0.14984866 | 0.125 |  |  |  |  | **0.001** |
 | Aptos |  | open | **0** |  |  |  |  |  | 1 |
 | NEAR | 0.5 | open |  | **0.2** |  |  |  |  |  |
 | Sui | 0.5 | open |  |  |  |  |  |  |  |
@@ -45,7 +45,7 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| Bitcoin | 0.00008 | open | **0.00002** | 0.00009 | open | 0.000028 | open | open | 0.0002 |
+| Bitcoin | 0.00008 | open | **0.00002** | 0.00009 | open | 0.000026 | open | open | 0.0002 |
 | BEP20 (BNB Chain) | 0.000004 | open | **0.00000029** |  |  |  |  |  | 0.00001 |
 | Lightning | 0.00002 |  | closed | open |  |  |  | open |  |
 | ERC20 (Ethereum) |  |  |  |  |  |  |  |  | 0.00014 |
@@ -56,11 +56,11 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| Ethereum | 0.001 | open | **0.0001267** | 0.000318 | open | 0.00048 | open | open | 0.0045 |
-| Optimism | 0.0002 | open | 0.0001267 | **0.00012** | open |  | open |  |  |
-| BEP20 (BNB Chain) | 0.00024 | open | **0.000005** | 0.0000379 |  |  |  |  | 0.0003 |
-| Arbitrum | closed | open | **0.000002** | 0.00005 | open |  |  |  | 0.00128 |
-| Base | 0.0003 | open | 0.000064 | **0.0000525** |  |  |  |  | 0.00128 |
+| Ethereum | 0.001 | open | **0.00012144** | 0.000318 | open | 0.00046 | open | open | 0.0042 |
+| Optimism | 0.0002 | open | 0.00012144 | **0.000117** | open |  | open |  |  |
+| BEP20 (BNB Chain) | 0.00024 | open | **0.000005** | 0.0000375 |  |  |  |  | 0.0003 |
+| Arbitrum | closed | open | **0.000002** | 0.00005 | open |  |  |  | 0.00121 |
+| Base | 0.0003 | open | 0.000061 | **0.0000525** |  |  |  |  | 0.00121 |
 | Polygon |  |  |  |  |  |  | open |  |  |
 | XRP Ledger |  |  |  |  |  |  | closed |  |  |
 
@@ -68,14 +68,14 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| Solana | 0.008 | open | **0.001** | **0.001** | open | 0.01 | open | open | 0.017 |
-| BEP20 (BNB Chain) |  |  |  |  |  |  |  |  | 0.009 |
+| Solana | 0.008 | open | **0.001** | **0.001** | open | 0.0096 | open | open | 0.016 |
+| BEP20 (BNB Chain) |  |  |  |  |  |  |  |  | 0.008 |
 
 ## XRP withdrawal fee, in XRP
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| XRP Ledger | 0.3 | open | **0.2** | **0.2** | open | 0.58 | open | open |  |
+| XRP Ledger | 0.3 | open | **0.2** | **0.2** | open | 0.56 | open | open |  |
 | BEP20 (BNB Chain) |  |  |  |  |  |  |  |  | 1 |
 
 ## TRX withdrawal fee, in TRX
@@ -94,13 +94,13 @@ Live, in nine languages: [USDT](https://cryptomarkets.cc/exchanges/networks/usdt
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | XT.COM |
 |---|---|---|---|---|---|---|---|---|
-| BNB Chain | 0.0012 | open | **0.00005** | 0.000125 | open | 0.00094 | open | 0.0011 |
+| BNB Chain | 0.0012 | open | **0.00005** | 0.000125 | open | 0.0009 | open | 0.0011 |
 
 ## DOGE withdrawal fee, in DOGE
 
 | Network | KuCoin | Gate | Bitget | WhiteBIT | Bithumb | Bitvavo | Bitstamp | Bitfinex | XT.COM |
 |---|---|---|---|---|---|---|---|---|---|
-| Dogecoin | 6.5717 | open | **4** | **4** | open | 7.3 | open | closed | 22 |
+| Dogecoin | 6.5717 | open | **4** | **4** | open | 6.3 | open | closed | 21 |
 
 "from": the fee grows with the amount. "open": the network is open, the exchange does not publish the fee. An empty cell: the exchange does not have this network. Bold: the lowest fee of the network.
 
