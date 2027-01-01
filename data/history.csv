@@ -1119,3 +1119,227 @@ date,coin,network,exchange,withdrawals,fee_in_coin
 2026-12-31,DOGE,Dogecoin,bithumb,open,
 2026-12-31,DOGE,Dogecoin,bitstamp,open,
 2026-12-31,DOGE,Dogecoin,bitfinex,closed,
+2027-01-01,USDT,TRC20 (TRON),whitebit,open,1
+2027-01-01,USDT,TRC20 (TRON),xt,open,1
+2027-01-01,USDT,TRC20 (TRON),bitget,open,1.5
+2027-01-01,USDT,TRC20 (TRON),kucoin,open,1.99
+2027-01-01,USDT,TRC20 (TRON),gate,open,
+2027-01-01,USDT,TRC20 (TRON),bithumb,open,
+2027-01-01,USDT,TRC20 (TRON),bitstamp,open,
+2027-01-01,USDT,TRC20 (TRON),bitfinex,open,
+2027-01-01,USDT,ERC20 (Ethereum),whitebit,open,0.75
+2027-01-01,USDT,ERC20 (Ethereum),bitget,open,1
+2027-01-01,USDT,ERC20 (Ethereum),xt,open,1
+2027-01-01,USDT,ERC20 (Ethereum),kucoin,open,5.5
+2027-01-01,USDT,ERC20 (Ethereum),gate,open,
+2027-01-01,USDT,ERC20 (Ethereum),bithumb,open,
+2027-01-01,USDT,ERC20 (Ethereum),bitstamp,open,
+2027-01-01,USDT,ERC20 (Ethereum),bitfinex,open,
+2027-01-01,USDT,Solana,bitget,open,0.5
+2027-01-01,USDT,Solana,whitebit,open,0.5
+2027-01-01,USDT,Solana,xt,open,1
+2027-01-01,USDT,Solana,kucoin,open,1.5
+2027-01-01,USDT,Solana,gate,open,
+2027-01-01,USDT,Solana,bitstamp,open,
+2027-01-01,USDT,Solana,bitfinex,open,
+2027-01-01,USDT,Avalanche,bitget,open,0.04
+2027-01-01,USDT,Avalanche,whitebit,open,0.04
+2027-01-01,USDT,Avalanche,kucoin,open,1
+2027-01-01,USDT,Avalanche,xt,open,1
+2027-01-01,USDT,Avalanche,gate,open,
+2027-01-01,USDT,Avalanche,bitfinex,open,
+2027-01-01,USDT,Aptos,bitget,open,0.03
+2027-01-01,USDT,Aptos,xt,open,0.1
+2027-01-01,USDT,Aptos,kucoin,open,0.5
+2027-01-01,USDT,Aptos,gate,open,
+2027-01-01,USDT,Aptos,bithumb,open,
+2027-01-01,USDT,Aptos,bitfinex,open,
+2027-01-01,USDT,BEP20 (BNB Chain),bitget,open,0.01
+2027-01-01,USDT,BEP20 (BNB Chain),xt,open,0.5
+2027-01-01,USDT,BEP20 (BNB Chain),kucoin,open,1
+2027-01-01,USDT,BEP20 (BNB Chain),whitebit,open,1
+2027-01-01,USDT,BEP20 (BNB Chain),gate,open,
+2027-01-01,USDT,TON,bitget,open,0.15
+2027-01-01,USDT,TON,whitebit,open,0.15
+2027-01-01,USDT,TON,kucoin,open,0.5
+2027-01-01,USDT,TON,xt,open,1
+2027-01-01,USDT,TON,gate,closed,
+2027-01-01,USDT,TON,bitfinex,open,
+2027-01-01,USDT,Arbitrum,bitget,open,0.1
+2027-01-01,USDT,Arbitrum,whitebit,open,0.1
+2027-01-01,USDT,Arbitrum,kucoin,open,1
+2027-01-01,USDT,Arbitrum,xt,open,2
+2027-01-01,USDT,Arbitrum,gate,open,
+2027-01-01,USDT,Optimism,bitget,open,0.014
+2027-01-01,USDT,Optimism,whitebit,open,0.027
+2027-01-01,USDT,Optimism,kucoin,open,1
+2027-01-01,USDT,Optimism,xt,open,1
+2027-01-01,USDT,Optimism,gate,open,
+2027-01-01,USDT,Polygon,xt,open,0.02
+2027-01-01,USDT,Polygon,whitebit,open,0.05
+2027-01-01,USDT,Polygon,bitget,open,0.07
+2027-01-01,USDT,Polygon,kucoin,open,0.8
+2027-01-01,USDT,Polygon,gate,open,
+2027-01-01,USDT,NEAR,whitebit,open,0.2
+2027-01-01,USDT,NEAR,kucoin,open,0.5
+2027-01-01,USDT,NEAR,gate,open,
+2027-01-01,USDT,NEAR,bitfinex,open,
+2027-01-01,USDT,Bitcoin,gate,closed,
+2027-01-01,USDC,ERC20 (Ethereum),whitebit,open,0.9
+2027-01-01,USDC,ERC20 (Ethereum),bitget,open,0.998902
+2027-01-01,USDC,ERC20 (Ethereum),bitvavo,open,1
+2027-01-01,USDC,ERC20 (Ethereum),xt,open,4
+2027-01-01,USDC,ERC20 (Ethereum),kucoin,open,5.5
+2027-01-01,USDC,ERC20 (Ethereum),gate,open,
+2027-01-01,USDC,ERC20 (Ethereum),bithumb,open,
+2027-01-01,USDC,ERC20 (Ethereum),bitstamp,open,
+2027-01-01,USDC,ERC20 (Ethereum),bitfinex,open,
+2027-01-01,USDC,Solana,whitebit,open,0.3
+2027-01-01,USDC,Solana,bitget,open,0.5
+2027-01-01,USDC,Solana,kucoin,open,1
+2027-01-01,USDC,Solana,xt,open,1
+2027-01-01,USDC,Solana,gate,open,
+2027-01-01,USDC,Solana,bitstamp,open,
+2027-01-01,USDC,Arbitrum,bitget,open,0.149836
+2027-01-01,USDC,Arbitrum,whitebit,open,0.175
+2027-01-01,USDC,Arbitrum,kucoin,open,1
+2027-01-01,USDC,Arbitrum,xt,open,1
+2027-01-01,USDC,Arbitrum,gate,open,
+2027-01-01,USDC,Arbitrum,bitstamp,open,
+2027-01-01,USDC,Optimism,bitget,open,0.05
+2027-01-01,USDC,Optimism,whitebit,open,0.05
+2027-01-01,USDC,Optimism,kucoin,open,1
+2027-01-01,USDC,Optimism,xt,open,1
+2027-01-01,USDC,Optimism,gate,open,
+2027-01-01,USDC,Optimism,bitstamp,open,
+2027-01-01,USDC,Polygon,xt,open,0.02
+2027-01-01,USDC,Polygon,bitget,open,0.12
+2027-01-01,USDC,Polygon,whitebit,open,0.12
+2027-01-01,USDC,Polygon,kucoin,open,0.7
+2027-01-01,USDC,Polygon,gate,open,
+2027-01-01,USDC,Polygon,bitstamp,open,
+2027-01-01,USDC,Avalanche,bitget,open,0.056
+2027-01-01,USDC,Avalanche,whitebit,open,0.25
+2027-01-01,USDC,Avalanche,kucoin,open,1
+2027-01-01,USDC,Avalanche,xt,open,1
+2027-01-01,USDC,Avalanche,gate,open,
+2027-01-01,USDC,Avalanche,bitstamp,open,
+2027-01-01,USDC,Base,bitget,open,0.099891
+2027-01-01,USDC,Base,whitebit,open,0.1
+2027-01-01,USDC,Base,kucoin,open,0.5
+2027-01-01,USDC,Base,xt,open,1
+2027-01-01,USDC,Base,gate,open,
+2027-01-01,USDC,BEP20 (BNB Chain),xt,open,0.001
+2027-01-01,USDC,BEP20 (BNB Chain),whitebit,open,0.125
+2027-01-01,USDC,BEP20 (BNB Chain),bitget,open,0.14983519
+2027-01-01,USDC,BEP20 (BNB Chain),gate,open,
+2027-01-01,USDC,Aptos,bitget,open,0
+2027-01-01,USDC,Aptos,xt,open,1
+2027-01-01,USDC,Aptos,gate,open,
+2027-01-01,USDC,NEAR,whitebit,open,0.2
+2027-01-01,USDC,NEAR,kucoin,open,0.5
+2027-01-01,USDC,NEAR,gate,open,
+2027-01-01,USDC,Sui,kucoin,open,0.5
+2027-01-01,USDC,Sui,gate,open,
+2027-01-01,USDC,Stellar,whitebit,open,1
+2027-01-01,USDC,Stellar,bitstamp,open,
+2027-01-01,USDC,TRC20 (TRON),gate,closed,
+2027-01-01,BTC,Bitcoin,bitget,open,0.00002
+2027-01-01,BTC,Bitcoin,bitvavo,open,0.000027
+2027-01-01,BTC,Bitcoin,kucoin,open,0.00008
+2027-01-01,BTC,Bitcoin,whitebit,open,0.00009
+2027-01-01,BTC,Bitcoin,xt,open,0.0002
+2027-01-01,BTC,Bitcoin,gate,open,
+2027-01-01,BTC,Bitcoin,bithumb,open,
+2027-01-01,BTC,Bitcoin,bitstamp,open,
+2027-01-01,BTC,Bitcoin,bitfinex,open,
+2027-01-01,BTC,BEP20 (BNB Chain),bitget,open,0.00000029
+2027-01-01,BTC,BEP20 (BNB Chain),kucoin,open,0.000004
+2027-01-01,BTC,BEP20 (BNB Chain),xt,open,0.00001
+2027-01-01,BTC,BEP20 (BNB Chain),gate,open,
+2027-01-01,BTC,Lightning,bitget,closed,0.00001
+2027-01-01,BTC,Lightning,kucoin,open,0.00002
+2027-01-01,BTC,Lightning,whitebit,open,
+2027-01-01,BTC,Lightning,bitfinex,open,
+2027-01-01,BTC,ERC20 (Ethereum),xt,open,0.00014
+2027-01-01,BTC,XRP Ledger,bitstamp,closed,
+2027-01-01,BTC,Arbitrum,kucoin,closed,0.0001
+2027-01-01,ETH,Ethereum,bitget,open,0.00012558
+2027-01-01,ETH,Ethereum,whitebit,open,0.000318
+2027-01-01,ETH,Ethereum,bitvavo,open,0.00047
+2027-01-01,ETH,Ethereum,kucoin,open,0.001
+2027-01-01,ETH,Ethereum,xt,open,0.0044
+2027-01-01,ETH,Ethereum,gate,open,
+2027-01-01,ETH,Ethereum,bithumb,open,
+2027-01-01,ETH,Ethereum,bitstamp,open,
+2027-01-01,ETH,Ethereum,bitfinex,open,
+2027-01-01,ETH,Optimism,whitebit,open,0.000118
+2027-01-01,ETH,Optimism,bitget,open,0.00012558
+2027-01-01,ETH,Optimism,kucoin,open,0.0002
+2027-01-01,ETH,Optimism,gate,open,
+2027-01-01,ETH,Optimism,bithumb,open,
+2027-01-01,ETH,Optimism,bitstamp,open,
+2027-01-01,ETH,BEP20 (BNB Chain),bitget,open,0.000005
+2027-01-01,ETH,BEP20 (BNB Chain),whitebit,open,0.0000375
+2027-01-01,ETH,BEP20 (BNB Chain),kucoin,open,0.00024
+2027-01-01,ETH,BEP20 (BNB Chain),xt,open,0.0003
+2027-01-01,ETH,BEP20 (BNB Chain),gate,open,
+2027-01-01,ETH,Arbitrum,bitget,open,0.000002
+2027-01-01,ETH,Arbitrum,whitebit,open,0.00005
+2027-01-01,ETH,Arbitrum,kucoin,closed,0.0002
+2027-01-01,ETH,Arbitrum,xt,open,0.00125
+2027-01-01,ETH,Arbitrum,gate,open,
+2027-01-01,ETH,Arbitrum,bithumb,open,
+2027-01-01,ETH,Base,whitebit,open,0.0000525
+2027-01-01,ETH,Base,bitget,open,0.000063
+2027-01-01,ETH,Base,kucoin,open,0.0003
+2027-01-01,ETH,Base,xt,open,0.00125
+2027-01-01,ETH,Base,gate,open,
+2027-01-01,ETH,Polygon,bitstamp,open,
+2027-01-01,ETH,XRP Ledger,bitstamp,closed,
+2027-01-01,SOL,Solana,bitget,open,0.001
+2027-01-01,SOL,Solana,whitebit,open,0.001
+2027-01-01,SOL,Solana,kucoin,open,0.008
+2027-01-01,SOL,Solana,bitvavo,open,0.0097
+2027-01-01,SOL,Solana,xt,open,0.017
+2027-01-01,SOL,Solana,gate,open,
+2027-01-01,SOL,Solana,bithumb,open,
+2027-01-01,SOL,Solana,bitstamp,open,
+2027-01-01,SOL,Solana,bitfinex,open,
+2027-01-01,SOL,BEP20 (BNB Chain),xt,open,0.008
+2027-01-01,XRP,XRP Ledger,bitget,open,0.2
+2027-01-01,XRP,XRP Ledger,whitebit,open,0.2
+2027-01-01,XRP,XRP Ledger,kucoin,open,0.3
+2027-01-01,XRP,XRP Ledger,bitvavo,open,0.57
+2027-01-01,XRP,XRP Ledger,gate,open,
+2027-01-01,XRP,XRP Ledger,bithumb,open,
+2027-01-01,XRP,XRP Ledger,bitstamp,open,
+2027-01-01,XRP,XRP Ledger,bitfinex,open,
+2027-01-01,XRP,BEP20 (BNB Chain),xt,open,1
+2027-01-01,TRX,TRON,kucoin,open,1.5
+2027-01-01,TRX,TRON,bitget,open,1.5
+2027-01-01,TRX,TRON,whitebit,open,1.5
+2027-01-01,TRX,TRON,bitvavo,open,1.5
+2027-01-01,TRX,TRON,xt,open,3
+2027-01-01,TRX,TRON,gate,open,
+2027-01-01,TRX,TRON,bithumb,open,
+2027-01-01,TRX,TRON,bitstamp,open,
+2027-01-01,TRX,TRON,bitfinex,open,
+2027-01-01,TON,TON,bitfinex,open,
+2027-01-01,BNB,BNB Chain,bitget,open,0.00005
+2027-01-01,BNB,BNB Chain,whitebit,open,0.000125
+2027-01-01,BNB,BNB Chain,bitvavo,open,0.00092
+2027-01-01,BNB,BNB Chain,xt,open,0.0011
+2027-01-01,BNB,BNB Chain,kucoin,open,0.0012
+2027-01-01,BNB,BNB Chain,gate,open,
+2027-01-01,BNB,BNB Chain,bithumb,open,
+2027-01-01,BNB,BNB Chain,bitstamp,open,
+2027-01-01,DOGE,Dogecoin,bitget,open,4
+2027-01-01,DOGE,Dogecoin,whitebit,open,4
+2027-01-01,DOGE,Dogecoin,kucoin,open,6.5717
+2027-01-01,DOGE,Dogecoin,bitvavo,open,7.3
+2027-01-01,DOGE,Dogecoin,xt,open,22
+2027-01-01,DOGE,Dogecoin,gate,open,
+2027-01-01,DOGE,Dogecoin,bithumb,open,
+2027-01-01,DOGE,Dogecoin,bitstamp,open,
+2027-01-01,DOGE,Dogecoin,bitfinex,closed,
